@@ -11,7 +11,7 @@ Building systems that work. Exploring what's possible with AI. Based in Nairobi 
 
 ## 🛠️ What I Use
 
-JavaScript • TypeScript • Angular • React • C# • SQL • Node.js • ASP.NET • AI/LLMs
+C# • .NET • JavaScript • TypeScript • Angular • React • SQL • Node.js • AI/LLMs
 
 ---
 
