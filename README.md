@@ -38,5 +38,5 @@ C# • .NET • JavaScript • TypeScript • Angular • React • SQL • Node
 ## 🤝 Let's Connect
 
 📧 Email: shyammehta@outlook.com  
-📱 Phone: +254715141554  
+📱 Phone: +254 787 141 554 / +254 715 141 554
 💼 LinkedIn: [shyamxmehta](https://www.linkedin.com/in/shyamxmehta/)
