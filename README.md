@@ -2,7 +2,7 @@
 
 # 👋 Hey! I'm Shyam
 
-**Software Engineer** | **AI Enthusiast** | **Problem Solver**
+**Full Stack Developer** | **AI Enthusiast** | **Problem Solver**
 
 Building systems that work. Exploring what's possible with AI. Based in Nairobi 🇰🇪
 
@@ -37,6 +37,7 @@ C# • .NET • JavaScript • TypeScript • Angular • React • SQL • Node
 
 ## 🤝 Let's Connect
 
+🌐 Website: [shyammehta.com](https://shyammehta.com)  
 📧 Email: shyammehta@outlook.com  
 📱 Phone: +254 787 141 554 / +254 715 141 554  
 💼 LinkedIn: [shyamxmehta](https://www.linkedin.com/in/shyamxmehta/)
